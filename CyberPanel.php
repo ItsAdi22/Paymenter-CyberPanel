@@ -260,7 +260,7 @@ class CyberPanel extends Server
                 'acl'          => $settings['acl'] ?? 'user',
             ]);
         } else {
-            $password = Str::password(12);
+            $password = Str::random(12);
 
             $this->request('createWebsite', [
                 'domainName'    => $properties['domain'],
